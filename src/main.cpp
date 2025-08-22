@@ -83,15 +83,9 @@ void TestHC00(){
   delay(50);
   if (digitalRead(pin3) == HIGH) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
-    // Serial.println("Gate 1 Case 1 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
   }
   delay(50);
 
@@ -101,15 +95,9 @@ void TestHC00(){
   if (digitalRead(pin3) == HIGH && Y1 == 1){
     Y1 = 1;
   }
-  // if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 2 Passed");
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
-    Serial.println("Gate 1 Case 2 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 1 Case 2 Failed");
   }
   delay(50);
 
@@ -119,15 +107,9 @@ void TestHC00(){
   if (digitalRead(pin3) == HIGH && Y1 == 1){
     Y1 = 1;
   }
-  // if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 3 Passed");
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 3 Passed");
   else {
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
     Y1 = 0;
-    Serial.println("Gate 1 Case 3 Failed");
+    // Serial.println("Gate 1 Case 3 Failed");
   }
   delay(50);
 
@@ -137,15 +119,9 @@ void TestHC00(){
   if (digitalRead(pin3) == LOW && Y1 == 1) {
     Y1 = 1;
   }
-  // if (digitalRead(pin3) == LOW) Serial.println("Gate 1 Case 4 Passed");
-  // else if (digitalRead(pin3) == LOW) Serial.println("Gate 1 Case 4 Passed");
   else {
     Y1 = 0;
-    Serial.println("Gate 1 Case 4 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 1 Case 4 Failed");
   }
   delay(50);
 
@@ -155,15 +131,10 @@ void TestHC00(){
   delay(50);
   if (digitalRead(pin6) == HIGH) {
     Y2 = 1;
-    Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
-    Serial.println("Gate 2 Case 1 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 2 Case 1 Failed");
   }
   delay(50);
 
@@ -173,15 +144,9 @@ void TestHC00(){
   if (digitalRead(pin6) == HIGH && Y2 == 1){
     Y2 = 1;
   }
-  // if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 2 Passed");
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 2 Passed");
   else {
     Y2 = 0;
-    Serial.println("Gate 2 Case 2 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 2 Case 2 Failed");
   }
   delay(50);
 
@@ -191,15 +156,9 @@ void TestHC00(){
   if (digitalRead(pin6) == HIGH && Y2 == 1){
     Y2 = 1;
   }
-  // if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 3 Passed");
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 3 Passed");
   else {
     Y2 = 0;
-    Serial.println("Gate 2 Case 3 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 2 Case 3 Failed");
   }
   delay(50);
 
@@ -209,16 +168,9 @@ void TestHC00(){
   if (digitalRead(pin6) == LOW && Y2 == 1) {
     Y2 = 1;
   }
-  
-  // if (digitalRead(pin6) == LOW) Serial.println("Gate 2 Case 4 Passed");
-  // else if (digitalRead(pin6) == LOW) Serial.println("Gate 2 Case 4 Passed");
   else {
     Y2 = 0;
-    Serial.println("Gate 2 Case 4 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 2 Case 4 Failed");
   }
   delay(50);
 
@@ -228,15 +180,10 @@ void TestHC00(){
   delay(50);
   if (digitalRead(pin8) == HIGH) {
     Y3 = 1;
-    Serial.println("Gate 3 Case 1 Passed");
   }
   else {
     Y3 = 0;
-    Serial.println("Gate 3 Case 1 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 3 Case 1 Failed");
   }
   delay(50);
 
@@ -246,15 +193,9 @@ void TestHC00(){
   if (digitalRead(pin8) == HIGH && Y3 == 1){
     Y3 = 1;
   }
-  // if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 2 Passed");
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
-    Serial.println("Gate 3 Case 2 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 3 Case 2 Failed");
   }
   delay(50);
 
@@ -264,15 +205,9 @@ void TestHC00(){
   if (digitalRead(pin8) == HIGH && Y3 == 1){
     Y3 = 1;
   }
-  // if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 3 Passed");
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 3 Passed");
   else {
     Y3 = 0;
-    Serial.println("Gate 3 Case 3 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 3 Case 3 Failed");
   }
   delay(50);
 
@@ -282,15 +217,9 @@ void TestHC00(){
   if (digitalRead(pin8) == LOW && Y3 == 1) {
     Y3 = 1;
   }
-  // if (digitalRead(pin8) == LOW) Serial.println("Gate 3 Case 4 Passed");
-  // else if (digitalRead(pin8) == LOW) Serial.println("Gate 3 Case 4 Passed");
   else {
-    // Y3 = 0;
-    Serial.println("Gate 3 Case 4 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    Y3 = 0;
+    // Serial.println("Gate 3 Case 4 Failed");
   }
   delay(50);
 
@@ -300,15 +229,10 @@ void TestHC00(){
   delay(50);
   if (digitalRead(pin11) == HIGH) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
-    Serial.println("Gate 4 Case 1 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 4 Case 1 Failed");
   }
   delay(50);
 
@@ -318,15 +242,9 @@ void TestHC00(){
   if (digitalRead(pin11) == HIGH && Y4 == 1){
     Y4 = 1;
   }
-  // if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 2 Passed");
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
-    Serial.println("Gate 4 Case 2 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 4 Case 2 Failed");
   }
   delay(50);
 
@@ -336,15 +254,9 @@ void TestHC00(){
   if (digitalRead(pin11) == HIGH && Y4 == 1){
     Y4 = 1;
   }
-  // if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 3 Passed");
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 3 Passed");
   else {
     Y4 = 0;
-    Serial.println("Gate 4 Case 3 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 4 Case 3 Failed");
   }
   delay(50);
 
@@ -354,15 +266,9 @@ void TestHC00(){
   if (digitalRead(pin11) == LOW && Y4 == 1) {
     Y4 = 1;
   }
-  // if (digitalRead(pin11) == LOW) Serial.println("Gate 4 Case 4 Passed");
-  // else if (digitalRead(pin11) == LOW) Serial.println("Gate 4 Case 4 Passed");
   else {
     Y4 = 0;
-    Serial.println("Gate 4 Case 4 Failed");
-    // Serial.println("74HC00 Not Good");
-    // lcd.setCursor(4,1);
-    // lcd.print("NOT GOOD");
-    // return;
+    // Serial.println("Gate 4 Case 4 Failed");
   }
   delay(100);
 
@@ -408,7 +314,6 @@ void TestHC02(){
   delay(50);
   if (digitalRead(pin1) == HIGH) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
@@ -421,9 +326,7 @@ void TestHC02(){
   delay(50);
   if (digitalRead(pin1) == LOW && Y1 == 1){
     Y1 = 1;
-    // Serial.println("Gate 1 Case 2 Passed");
   }
-  // else if (digitalRead(pin1) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 2 Failed");
@@ -436,7 +339,6 @@ void TestHC02(){
   if (digitalRead(pin3) == LOW && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin1) == LOW) Serial.println("Gate 1 Case 3 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 3 Failed");
@@ -449,7 +351,6 @@ void TestHC02(){
   if (digitalRead(pin1) == LOW && Y1 == 1) {
     Y1 = 1;
   }
-  // else if (digitalRead(pin1) == LOW) Serial.println("Gate 1 Case 4 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 4 Failed");
@@ -462,7 +363,6 @@ void TestHC02(){
   delay(50);
   if (digitalRead(pin4) == HIGH) {
     Y2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
@@ -476,7 +376,6 @@ void TestHC02(){
   if (digitalRead(pin4) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin4) == LOW) Serial.println("Gate 2 Case 2 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 2 Failed");
@@ -489,7 +388,6 @@ void TestHC02(){
   if (digitalRead(pin4) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin4) == LOW) Serial.println("Gate 2 Case 3 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 3 Failed");
@@ -502,7 +400,6 @@ void TestHC02(){
   if (digitalRead(pin4) == LOW && Y2 == 1) {
     Y2 = 1;
   }
-  // else if (digitalRead(pin4) == LOW) Serial.println("Gate 2 Case 4 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 4 Failed");
@@ -528,7 +425,6 @@ void TestHC02(){
   if (digitalRead(pin10) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin10) == LOW) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 2 Failed");
@@ -541,7 +437,6 @@ void TestHC02(){
   if (digitalRead(pin10) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin10) == LOW) Serial.println("Gate 3 Case 3 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 3 Failed");
@@ -554,7 +449,6 @@ void TestHC02(){
   if (digitalRead(pin10) == LOW && Y3 == 1) {
     Y3 = 1;
   }
-  // else if (digitalRead(pin10) == LOW) Serial.println("Gate 3 Case 4 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 4 Failed");
@@ -567,7 +461,6 @@ void TestHC02(){
   delay(50);
   if (digitalRead(pin13) == HIGH) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
@@ -581,7 +474,6 @@ void TestHC02(){
   if (digitalRead(pin13) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin13) == LOW) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 2 Failed");
@@ -594,7 +486,6 @@ void TestHC02(){
   if (digitalRead(pin13) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin13) == LOW) Serial.println("Gate 4 Case 3 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 3 Failed");
@@ -607,7 +498,6 @@ void TestHC02(){
   if (digitalRead(pin13) == LOW && Y4 == 1) {
     Y4 = 1;
   }
-  // else if (digitalRead(pin13) == LOW) Serial.println("Gate 4 Case 4 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 4 Failed");
@@ -655,7 +545,6 @@ void TestHC08(){
   delay(50);
   if (digitalRead(pin3) == LOW) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
@@ -669,7 +558,6 @@ void TestHC08(){
   if (digitalRead(pin3) == LOW && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 2 Failed");
@@ -682,7 +570,6 @@ void TestHC08(){
   if (digitalRead(pin3) == LOW && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == LOW) Serial.println("Gate 1 Case 3 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 3 Failed");
@@ -695,7 +582,6 @@ void TestHC08(){
   if (digitalRead(pin3) == HIGH && Y1 == 1) {
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 4 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 4 Failed");
@@ -708,7 +594,6 @@ void TestHC08(){
   delay(50);
   if (digitalRead(pin6) == LOW) {
     Y2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
@@ -722,7 +607,6 @@ void TestHC08(){
   if (digitalRead(pin6) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == LOW) Serial.println("Gate 2 Case 2 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 2 Failed");
@@ -735,7 +619,6 @@ void TestHC08(){
   if (digitalRead(pin6) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == LOW) Serial.println("Gate 2 Case 3 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 3 Failed");
@@ -748,7 +631,6 @@ void TestHC08(){
   if (digitalRead(pin6) == HIGH && Y2 == 1) {
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 4 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 4 Failed");
@@ -761,7 +643,6 @@ void TestHC08(){
   delay(50);
   if (digitalRead(pin8) == LOW) {
     Y3 = 1;
-    // Serial.println("Gate 3 Case 1 Passed");
   }
   else {
     Y3 = 0;
@@ -775,7 +656,6 @@ void TestHC08(){
   if (digitalRead(pin8) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == LOW) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 2 Failed");
@@ -788,7 +668,6 @@ void TestHC08(){
   if (digitalRead(pin8) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == LOW) Serial.println("Gate 3 Case 3 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 3 Failed");
@@ -801,7 +680,6 @@ void TestHC08(){
   if (digitalRead(pin8) == HIGH && Y3 == 1) {
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 4 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 4 Failed");
@@ -814,7 +692,6 @@ void TestHC08(){
   delay(50);
   if (digitalRead(pin11) == LOW) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
@@ -828,7 +705,6 @@ void TestHC08(){
   if (digitalRead(pin11) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == LOW) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 2 Failed");
@@ -841,7 +717,6 @@ void TestHC08(){
   if (digitalRead(pin11) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == LOW) Serial.println("Gate 4 Case 3 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 3 Failed");
@@ -854,7 +729,6 @@ void TestHC08(){
   if (digitalRead(pin11) == HIGH && Y4 == 1) {
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 4 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 4 Failed");
@@ -903,7 +777,6 @@ void TestHC32(){
   delay(50);
   if (digitalRead(pin3) == LOW) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
@@ -917,7 +790,6 @@ void TestHC32(){
   if (digitalRead(pin3) == HIGH && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 2 Failed");
@@ -930,7 +802,6 @@ void TestHC32(){
   if (digitalRead(pin3) == HIGH && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 3 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 3 Failed");
@@ -943,7 +814,6 @@ void TestHC32(){
   if (digitalRead(pin3) == HIGH && Y1 == 1) {
     Y1 = 1;
   }
-  // else if (digitalRead(pin3) == HIGH) Serial.println("Gate 1 Case 4 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 4 Failed");
@@ -956,7 +826,6 @@ void TestHC32(){
   delay(50);
   if (digitalRead(pin6) == LOW) {
     Y2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
@@ -970,7 +839,6 @@ void TestHC32(){
   if (digitalRead(pin6) == HIGH && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 2 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 2 Failed");
@@ -983,7 +851,6 @@ void TestHC32(){
   if (digitalRead(pin6) == HIGH && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 3 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 3 Failed");
@@ -996,7 +863,6 @@ void TestHC32(){
   if (digitalRead(pin6) == HIGH && Y2 == 1) {
     Y2 = 1;
   }
-  // else if (digitalRead(pin6) == HIGH) Serial.println("Gate 2 Case 4 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 4 Failed");
@@ -1009,7 +875,6 @@ void TestHC32(){
   delay(50);
   if (digitalRead(pin8) == LOW) {
     Y3 = 1;
-    // Serial.println("Gate 3 Case 1 Passed");
   }
   else {
     Y3 = 0;
@@ -1023,7 +888,6 @@ void TestHC32(){
   if (digitalRead(pin8) == HIGH && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 2 Failed");
@@ -1036,7 +900,6 @@ void TestHC32(){
   if (digitalRead(pin8) == HIGH && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 3 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 3 Failed");
@@ -1049,7 +912,6 @@ void TestHC32(){
   if (digitalRead(pin8) == HIGH && Y3 == 1) {
     Y3 = 1;
   }
-  // else if (digitalRead(pin8) == HIGH) Serial.println("Gate 3 Case 4 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 4 Failed");
@@ -1062,7 +924,6 @@ void TestHC32(){
   delay(50);
   if (digitalRead(pin11) == LOW) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
@@ -1076,7 +937,6 @@ void TestHC32(){
   if (digitalRead(pin11) == HIGH && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 2 Failed");
@@ -1089,7 +949,6 @@ void TestHC32(){
   if (digitalRead(pin11) == HIGH && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 3 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 3 Failed");
@@ -1102,7 +961,6 @@ void TestHC32(){
   if (digitalRead(pin11) == HIGH && Y4 == 1) {
     Y4 = 1;
   }
-  // else if (digitalRead(pin11) == HIGH) Serial.println("Gate 4 Case 4 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 4 Failed");
@@ -1151,7 +1009,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin2) == HIGH) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
@@ -1162,7 +1019,6 @@ void TestHC04(){
   if (digitalRead(pin2) == LOW && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin2) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 2 Failed");
@@ -1173,7 +1029,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin4) == HIGH) {
     Y2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
@@ -1184,7 +1039,6 @@ void TestHC04(){
   if (digitalRead(pin4) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin4) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 2 Failed");
@@ -1195,7 +1049,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin6) == HIGH) {
     Y3 = 1;
-    // Serial.println("Gate 3 Case 1 Passed");
   }
   else {
     Y3 = 0;
@@ -1206,7 +1059,6 @@ void TestHC04(){
   if (digitalRead(pin6) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin6) == LOW) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 2 Failed");
@@ -1217,7 +1069,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin8) == HIGH) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
@@ -1228,7 +1079,6 @@ void TestHC04(){
   if (digitalRead(pin8) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin8) == LOW) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 2 Failed");
@@ -1239,7 +1089,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin10) == HIGH) {
     Y5 = 1;
-    // Serial.println("Gate 5 Case 1 Passed");
   }
   else {
     Y5 = 0;
@@ -1250,7 +1099,6 @@ void TestHC04(){
   if (digitalRead(pin10) == LOW && Y1 == 1){
     Y5 = 1;
   }
-  // else if (digitalRead(pin10) == LOW) Serial.println("Gate 5 Case 2 Passed");
   else {
     Y5 = 0;
     // Serial.println("Gate 5 Case 2 Failed");
@@ -1261,7 +1109,6 @@ void TestHC04(){
   delay(50);
   if (digitalRead(pin12) == HIGH) {
     Y6 = 1;
-    // Serial.println("Gate 6 Case 1 Passed");
   }
   else {
     Y6 = 0;
@@ -1272,7 +1119,6 @@ void TestHC04(){
   if (digitalRead(pin12) == LOW && Y6 == 1){
     Y6 = 1;
   }
-  // else if (digitalRead(pin2) == LOW) Serial.println("Gate 6 Case 2 Passed");
   else {
     Y6 = 0;
     // Serial.println("Gate 6 Case 2 Failed");
@@ -1320,7 +1166,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin2) == HIGH) {
     Y1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Y1 = 0;
@@ -1331,7 +1176,6 @@ void TestLS14(){
   if (digitalRead(pin2) == LOW && Y1 == 1){
     Y1 = 1;
   }
-  // else if (digitalRead(pin2) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y1 = 0;
     // Serial.println("Gate 1 Case 2 Failed");
@@ -1342,7 +1186,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin4) == HIGH) {
     Y2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Y2 = 0;
@@ -1353,7 +1196,6 @@ void TestLS14(){
   if (digitalRead(pin4) == LOW && Y2 == 1){
     Y2 = 1;
   }
-  // else if (digitalRead(pin4) == LOW) Serial.println("Gate 1 Case 2 Passed");
   else {
     Y2 = 0;
     // Serial.println("Gate 2 Case 2 Failed");
@@ -1364,7 +1206,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin6) == HIGH) {
     Y3 = 1;
-    // Serial.println("Gate 3 Case 1 Passed");
   }
   else {
     Y3 = 0;
@@ -1375,7 +1216,6 @@ void TestLS14(){
   if (digitalRead(pin6) == LOW && Y3 == 1){
     Y3 = 1;
   }
-  // else if (digitalRead(pin6) == LOW) Serial.println("Gate 3 Case 2 Passed");
   else {
     Y3 = 0;
     // Serial.println("Gate 3 Case 2 Failed");
@@ -1386,7 +1226,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin8) == HIGH) {
     Y4 = 1;
-    // Serial.println("Gate 4 Case 1 Passed");
   }
   else {
     Y4 = 0;
@@ -1397,7 +1236,6 @@ void TestLS14(){
   if (digitalRead(pin8) == LOW && Y4 == 1){
     Y4 = 1;
   }
-  // else if (digitalRead(pin8) == LOW) Serial.println("Gate 4 Case 2 Passed");
   else {
     Y4 = 0;
     // Serial.println("Gate 4 Case 2 Failed");
@@ -1408,7 +1246,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin10) == HIGH) {
     Y5 = 1;
-    // Serial.println("Gate 5 Case 1 Passed");
   }
   else {
     Y5 = 0;
@@ -1419,7 +1256,6 @@ void TestLS14(){
   if (digitalRead(pin10) == LOW && Y1 == 1){
     Y5 = 1;
   }
-  // else if (digitalRead(pin10) == LOW) Serial.println("Gate 5 Case 2 Passed");
   else {
     Y5 = 0;
     // Serial.println("Gate 5 Case 2 Failed");
@@ -1430,7 +1266,6 @@ void TestLS14(){
   delay(50);
   if (digitalRead(pin12) == HIGH) {
     Y6 = 1;
-    // Serial.println("Gate 6 Case 1 Passed");
   }
   else {
     Y6 = 0;
@@ -1441,7 +1276,6 @@ void TestLS14(){
   if (digitalRead(pin12) == LOW && Y6 == 1){
     Y6 = 1;
   }
-  // else if (digitalRead(pin2) == LOW) Serial.println("Gate 6 Case 2 Passed");
   else {
     Y6 = 0;
     // Serial.println("Gate 6 Case 2 Failed");
@@ -1490,7 +1324,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == HIGH && digitalRead(pin6) == LOW){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 1 Passed");
   }
   else {
     Gate1 = 0;
@@ -1503,7 +1336,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == LOW && digitalRead(pin6) == HIGH && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 2 Passed");
   }
   else{
     Gate1 = 0;
@@ -1517,7 +1349,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == HIGH && digitalRead(pin6) == HIGH && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 3 Passed");
   }
   else{
     Gate1 = 0;
@@ -1532,7 +1363,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == HIGH && digitalRead(pin6) == LOW && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 4 Passed");
   }
   else{
     Gate1 = 0;
@@ -1544,7 +1374,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == HIGH && digitalRead(pin6) == LOW && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 8 Passed");
   }
   else{
     Gate1 = 0;
@@ -1556,7 +1385,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == HIGH && digitalRead(pin6) == LOW && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 6 Passed");
     digitalWrite(pin3, LOW);
   }
   else{
@@ -1572,7 +1400,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == LOW && digitalRead(pin6) == HIGH && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Case 5 Passed");
   }
   else{
     Gate1 = 0;
@@ -1584,7 +1411,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin5) == LOW && digitalRead(pin6) == HIGH && Gate1 == 1){
     Gate1 = 1;
-    // Serial.println("Gate 1 Passed");
     digitalWrite(pin3, LOW);
   }
   else{
@@ -1599,7 +1425,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == HIGH && digitalRead(pin8) == LOW){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 1 Passed");
   }
   else {
     Gate2 = 0;
@@ -1612,7 +1437,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == LOW && digitalRead(pin8) == HIGH && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 2 Passed");
   }
   else{
     Gate2 = 0;
@@ -1626,7 +1450,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == HIGH && digitalRead(pin8) == HIGH && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 3 Passed");
   }
   else{
     Gate2 = 0;
@@ -1641,7 +1464,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == HIGH && digitalRead(pin8) == LOW && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 4 Passed");
   }
   else{
     Gate2 = 0;
@@ -1653,7 +1475,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == HIGH && digitalRead(pin8) == LOW && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 8 Passed");
   }
   else{
     Gate2 = 0;
@@ -1665,7 +1486,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == HIGH && digitalRead(pin8) == LOW && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 6 Passed");
     digitalWrite(pin11, LOW);
   }
   else{
@@ -1681,7 +1501,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == LOW && digitalRead(pin8) == HIGH && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Case 5 Passed");
   }
   else{
     Gate2 = 0;
@@ -1693,7 +1512,6 @@ void TestHC74(){
   delay(50);
   if(digitalRead(pin9) == LOW && digitalRead(pin8) == HIGH && Gate2 == 1){
     Gate2 = 1;
-    // Serial.println("Gate 2 Passed");
     digitalWrite(pin11, LOW);
   }
   else{
@@ -1792,6 +1610,7 @@ void TestLS164(){
   }
 }
 
+// Display Menu on LCD
 void MenuDisplay(){
   lcd.clear();
   if(Select == 0){
@@ -1913,6 +1732,7 @@ void loop(){
 
   latch = 0;
 
+  // Test Selected IC
   switch (Select){
     case 0:
       Serial.println("Testing 74HC00 NAND Gate");
